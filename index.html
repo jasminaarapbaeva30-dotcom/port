@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Жанара | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#00ffd5;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00ffd5;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee")
+center/cover no-repeat fixed;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+animation:fade 1.5s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.profile{
+width:190px;
+height:190px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #00ffd5;
+box-shadow:0 0 40px #00ffd5;
+margin-bottom:25px;
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.hero span{
+color:#00ffd5;
+}
+
+.subtitle{
+font-size:20px;
+margin-bottom:25px;
+color:#ddd;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:#00ffd5;
+color:black;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:0.4s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 25px #00ffd5;
+}
+
+/* SECTION */
+
+section{
+padding:100px 10%;
+}
+
+.title{
+font-size:42px;
+text-align:center;
+margin-bottom:60px;
+color:#00ffd5;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00ffd5;
+}
+
+/* SKILLS */
+
+.skill{
+margin-bottom:25px;
+}
+
+.skill h3{
+margin-bottom:10px;
+}
+
+.bar{
+height:14px;
+background:#222;
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+background:#00ffd5;
+border-radius:20px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:15px;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #00ffd5;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:15px 0;
+font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:#02030a;
+margin-top:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+nav{
+padding:20px;
+flex-direction:column;
+gap:15px;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.subtitle{
+font-size:16px;
+}
+
+.profile{
+width:150px;
+height:150px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<div class="logo">Janara</div>
+
+<ul>
+<li><a href="#about">Мен жөнүндө</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#gallery">Галерея</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<div class="hero-content">
+
+<img class="profile" src="myphoto.jpg" alt="фото">
+
+<h1>Салам, мен <span>Жанара</span></h1>
+
+<div class="subtitle">
+Креативдүү программист • UI Designer • Web Developer
+</div>
+
+<a href="#contact" class="btn">Байланышуу</a>
+
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="title">Мен жөнүндө</h2>
+
+<div class="about">
+
+<div class="card">
+<h3>👩‍💻 Developer</h3>
+<p>
+Мен заманбап web сайттарды жасоону үйрөнүп жатам.
+HTML, CSS жана Python менен иштейм.
+</p>
+</div>
+
+<div class="card">
+<h3>🎨 Дизайн</h3>
+<p>
+Кооз жана responsive интерфейстерди түзгүм келет.
+</p>
+</div>
+
+<div class="card">
+<h3>🚀 Максат</h3>
+<p>
+Профессионал Full Stack Developer болуп чоң проекттерди жасоо.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="title">Менин Skills</h2>
+
+<div class="skill">
+<h3>HTML</h3>
+<div class="bar">
+<div class="fill" style="width:95%"></div>
+</div>
+</div>
+
+<div class="skill">
+<h3>CSS</h3>
+<div class="bar">
+<div class="fill" style="width:90%"></div>
+</div>
+</div>
+
+<!-- %
+<div class="skill">
+<h3>Python</h3>
+<div class="bar">
+<div class="fill" style="width:80%"></div>
+</div>
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<h2 class="title">Галерея</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200" alt="">
+
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200" alt="">
+
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1200" alt="">
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<div class="contact">
+
+<p>📧 Email: janara@gmail.com</p>
+<p>📱 Instagram: @janara_dev</p>
+<p>🌍 Kyrgyzstan</p>
+
+<a href="#" class="btn">Message</a>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+© 2026 Janara Portfolio | Бардык укуктар корголгон
+</footer>
+
+</body>
+</html>
